@@ -34,5 +34,4 @@ for category, data in category_report.items():
         print("  }")
     else:
         print("  },")
-
 print("}")
